@@ -1,5 +1,7 @@
 # 拾忆 · AI Cloud Memory
 
+**简体中文** · [English](README.en.md)
+
 把长期偏好和项目背景带到下一次 AI 对话。拾忆提供一个可对话操作的 Skill 和一个在本机运行的管理窗口，支持离线保存，也可以把选中的记忆同步到自己的 GitHub 私有库。
 
 **[下载 v0.3 安装包](https://github.com/shirosaLithos/ai-cloud-memory-skill/raw/refs/heads/main/dist/ai-cloud-memory-v0.3.zip)** · [查看技能说明](ai-cloud-memory/SKILL.md) · [对话操作协议](ai-cloud-memory/references/agent.md)
