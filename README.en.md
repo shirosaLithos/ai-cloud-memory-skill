@@ -4,13 +4,25 @@
 
 Bring your preferences and project context into your next AI conversation. Manage memories through an AI agent or a local browser window. Keep everything on your device, or sync selected entries to a private GitHub repository you control.
 
+## Install with one prompt
+
+Copy this prompt into an AI assistant such as Codex that can access GitHub, write local files, and install skills.
+
+```text
+Please install the AI Cloud Memory skill from https://github.com/shirosaLithos/ai-cloud-memory-skill/tree/main/ai-cloud-memory, check for Python 3.9+, and verify the installation with the offline demo while preserving existing settings and keeping all memories local.
+```
+
+The demo uses sample data and needs no GitHub sign-in. Reload skills if your assistant asks you to. When you're ready, say **“Use AI Cloud Memory to create a memory library on this device only.”**
+
+If your assistant only supports chat, follow the manual setup steps below.
+
 **[Download v0.3 (ZIP)](https://github.com/shirosaLithos/ai-cloud-memory-skill/raw/refs/heads/main/dist/ai-cloud-memory-v0.3.zip)** · [Skill instructions](ai-cloud-memory/SKILL.md) · [Agent protocol](ai-cloud-memory/references/agent.md)
 
 > **Keep personal memories private.** This public repository distributes the tool. Store your memories locally or in a separate private repository. Remove personal details, tokens, and local session URLs before sharing an issue or screenshot.
 
 ![The local setup screen with options to create a private repository, connect an existing one, or work offline](docs/welcome.png)
 
-## Quick start
+## Manual setup
 
 Install [Python 3.9 or later](https://www.python.org/downloads/) and extract the ZIP. The app uses only the Python standard library. The interface and bundled instructions are in Chinese, so this guide includes the exact labels to look for.
 
@@ -30,7 +42,7 @@ If your agent supports `SKILL.md`, place the entire extracted `ai-cloud-memory` 
 
 > Use $ai-cloud-memory to set up a memory library I can share across AI assistants. Start locally and let me choose which entries to sync to GitHub later.
 
-You can also give your agent [this repository link](https://github.com/shirosaLithos/ai-cloud-memory-skill) and ask it to install the `ai-cloud-memory` subdirectory. The agent and browser share the same personal library. Exit the browser session before switching to the agent.
+The agent and browser share the same personal library. Exit the browser session before switching to the agent.
 
 ## Connect GitHub and other AI assistants
 

@@ -4,13 +4,25 @@
 
 把长期偏好和项目背景带到下一次 AI 对话。拾忆提供一个可对话操作的 Skill 和一个在本机运行的管理窗口，支持离线保存，也可以把选中的记忆同步到自己的 GitHub 私有库。
 
+## 复制一句话，让 AI 帮你安装
+
+打开能联网、读写本机文件并安装技能的 AI 助手（例如 Codex），复制下面这句话发给它。
+
+```text
+请从 https://github.com/shirosaLithos/ai-cloud-memory-skill/tree/main/ai-cloud-memory 安装拾忆技能，检查 Python 3.9+ 并用离线演示验证安装，保留已有配置，不上传任何记忆。
+```
+
+演示只用虚构数据，无需登录 GitHub。安装后，如果助手提示需要重新加载技能，请按提示操作。准备好后对它说 **「用拾忆帮我建一个记忆库，先只保存在本机。」**
+
+如果你的助手只能聊天，可以按下方步骤手动安装。
+
 **[下载 v0.3 安装包](https://github.com/shirosaLithos/ai-cloud-memory-skill/raw/refs/heads/main/dist/ai-cloud-memory-v0.3.zip)** · [查看技能说明](ai-cloud-memory/SKILL.md) · [对话操作协议](ai-cloud-memory/references/agent.md)
 
 > 这个公开仓库只分发工具。请将个人记忆存放在本地或另建的私有仓库中。提交问题时请隐去个人资料、账号令牌和会话地址。
 
 ![拾忆的本地引导窗口](docs/welcome.png)
 
-## 第一次使用
+## 手动安装与启动
 
 准备好 [Python 3.9 或更高版本](https://www.python.org/downloads/)，解压下载的 ZIP。主程序只使用 Python 标准库。**想先看看效果？** Windows 用户双击解压目录中的 **体验演示.cmd**，用虚构数据试一次「比较与同步」，不需要 GitHub 账号。
 
@@ -22,13 +34,13 @@
 
 浏览器打开后按页面引导操作。使用期间请保留启动窗口，结束时点右上角「退出」。本地服务仅监听回环地址，闲置一小时后关闭。
 
-### 让智能体引导
+### 手动安装到智能体
 
 将解压后的整个 `ai-cloud-memory` 文件夹放入支持 SKILL.md 的智能体技能目录。例如，Codex 可使用 `~/.codex/skills/ai-cloud-memory/`。重新加载技能后，可以直接说：
 
 > 用 $ai-cloud-memory 帮我创建跨 AI 记忆库，先在本地保存，之后再选择同步到 GitHub 的条目。
 
-也可以让已有的智能体代为安装，将本仓库地址交给它，指定安装 `ai-cloud-memory` 子目录。对话与管理窗口共用个人库，切换入口时请先退出原窗口。
+对话与管理窗口共用个人库，切换入口时请先退出原窗口。
 
 ### 连接 GitHub
 
