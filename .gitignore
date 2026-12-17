@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.vscode/
+.DS_Store
+.ai-cloud-memory/
+current.json
+memory-local*.json
+memory-plan*.json
+history/
+sync-backups/
+memory/
+*.log
+*.zip
+!dist/ai-cloud-memory-v0.3.zip
