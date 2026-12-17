@@ -1,0 +1,65 @@
+1
+00:00:00,100 --> 00:00:03,000
+“Outline first, or start writing?”
+Why does every AI ask me again?
+
+2
+00:00:03,233 --> 00:00:06,133
+MemoLeaf
+One set of preferences across your AI assistants.
+
+3
+00:00:06,400 --> 00:00:09,200
+Copy the install prompt from the project page.
+Send it to an AI that can install skills.
+
+4
+00:00:09,233 --> 00:00:11,166
+“Install MemoLeaf and try the offline demo.”
+
+5
+00:00:11,400 --> 00:00:13,400
+Enter a preference or import a list.
+
+6
+00:00:13,433 --> 00:00:16,133
+“Start with an outline.”
+Review the entry and select it to save.
+
+7
+00:00:16,400 --> 00:00:19,900
+Keep it on this device, or sync it
+to your own private GitHub repository.
+
+8
+00:00:20,100 --> 00:00:22,633
+You choose which memories to share.
+
+9
+00:00:22,666 --> 00:00:24,900
+Preview the changes before confirming.
+
+10
+00:00:25,033 --> 00:00:27,300
+One preference. Two assistants.
+Each needs access to your library.
+
+11
+00:00:27,333 --> 00:00:29,733
+“Write an article about tides.”
+ChatGPT starts with an article outline.
+
+12
+00:00:29,766 --> 00:00:32,300
+“Prepare a research briefing.”
+Claude starts with a presentation outline.
+
+13
+00:00:32,700 --> 00:00:37,200
+MemoLeaf
+Different AIs. Same you.
+
+14
+00:00:37,733 --> 00:00:42,000
+Search GitHub for ai-cloud-memory-skill
+and copy the install prompt.

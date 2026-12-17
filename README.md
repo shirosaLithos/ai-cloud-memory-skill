@@ -1,15 +1,19 @@
-# 拾忆 · AI Cloud Memory
+# 拾忆 · MemoLeaf
 
 **简体中文** · [English](README.en.md)
 
 把长期偏好和项目背景带到下一次 AI 对话。拾忆提供一个可对话操作的 Skill 和一个在本机运行的管理窗口，支持离线保存，也可以把选中的记忆同步到自己的 GitHub 私有库。
+
+[![拾忆而不失忆 · 换个 AI，继续做自己。](docs/MemoLeaf-preview.gif)](docs/MemoLeaf.mp4)
+
+**[▶ 下载完整宣传片（MP4）](https://github.com/shirosaLithos/ai-cloud-memory-skill/raw/refs/heads/main/docs/MemoLeaf.mp4)** · 42.5 s · 1080p · [英文字幕](docs/MemoLeaf.en.srt)
 
 ## 复制一句话，让 AI 帮你安装
 
 打开能联网、读写本机文件并安装技能的 AI 助手（例如 Codex），复制下面这句话发给它。
 
 ```text
-请从 https://github.com/shirosaLithos/ai-cloud-memory-skill/tree/main/ai-cloud-memory 安装拾忆技能，检查 Python 3.9+ 并用离线演示验证安装，保留已有配置，不上传任何记忆。
+请从 https://github.com/shirosaLithos/ai-cloud-memory-skill/tree/main/ai-cloud-memory 安装拾忆（MemoLeaf）技能，检查 Python 3.9+ 并用离线演示验证安装，保留已有配置，不上传任何记忆。
 ```
 
 演示只用虚构数据，无需登录 GitHub。安装后，如果助手提示需要重新加载技能，请按提示操作。准备好后对它说 **「用拾忆帮我建一个记忆库，先只保存在本机。」**
@@ -74,4 +78,4 @@ python -B checks/test_live.py
 python -B checks/test_cloud_ui.py
 ```
 
-安装包 SHA-256 为 `2082957714fac7e573d48e4bc22a87beef2f548a1ef8ab1908e740036dbde923`。
+安装包 SHA-256 为 `3288b7ef4c0df91c146ff92547e56486382185cab19c4632db8a1d78d1583180`。

@@ -188,7 +188,7 @@ def push(target,branch,tree,rev,docs):
     base='repos/'+target+'/git/'
     entries=[dict(path=p,mode='100644',type='blob',content=s) for p,s in docs.items()]
     new=m.api(base+'trees',dict(base_tree=tree,tree=entries))
-    message=f'Merge selected memories\n\nAgent-Source: AI Cloud Memory / Sync\nMemory-Date: {date.today()}\nReason: user-reviewed sync plan'
+    message=f'Merge selected memories\n\nAgent-Source: MemoLeaf / Sync\nMemory-Date: {date.today()}\nReason: user-reviewed sync plan'
     commit=m.api(base+'commits',dict(message=message,tree=new['sha'],parents=[rev]))
     m.api(base+'refs/heads/'+branch,dict(sha=commit['sha'],force=False),'PATCH')
     actual,version,*_=remote(target)

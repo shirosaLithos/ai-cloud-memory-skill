@@ -1,4 +1,6 @@
 * text=auto eol=lf
-*.cmd -text
+*.cmd -text whitespace=cr-at-eol
 *.png binary
 *.zip binary
+*.mp4 binary
+*.gif binary

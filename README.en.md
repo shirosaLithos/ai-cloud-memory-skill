@@ -1,18 +1,22 @@
-# AI Cloud Memory · 拾忆
+# MemoLeaf · 拾忆
 
 [简体中文](README.md) · **English**
 
-Bring your preferences and project context into your next AI conversation. Manage memories through an AI agent or a local browser window. Keep everything on your device, or sync selected entries to a private GitHub repository you control.
+Bring your preferences and project context into your next AI conversation. Use MemoLeaf to manage memories through an AI agent or a local browser window. Keep everything on your device, or sync selected entries to a private GitHub repository you control.
+
+[![MemoLeaf · Different AIs. Same you.](docs/MemoLeaf-preview.gif)](docs/MemoLeaf.mp4)
+
+**[▶ Download the full film (MP4)](https://github.com/shirosaLithos/ai-cloud-memory-skill/raw/refs/heads/main/docs/MemoLeaf.mp4)** · 42.5 s · 1080p · [English subtitles](docs/MemoLeaf.en.srt)
 
 ## Install with one prompt
 
 Copy this prompt into an AI assistant such as Codex that can access GitHub, write local files, and install skills.
 
 ```text
-Please install the AI Cloud Memory skill from https://github.com/shirosaLithos/ai-cloud-memory-skill/tree/main/ai-cloud-memory, check for Python 3.9+, and verify the installation with the offline demo while preserving existing settings and keeping all memories local.
+Please install the MemoLeaf skill from https://github.com/shirosaLithos/ai-cloud-memory-skill/tree/main/ai-cloud-memory, check for Python 3.9+, and verify the installation with the offline demo while preserving existing settings and keeping all memories local.
 ```
 
-The demo uses sample data and needs no GitHub sign-in. Reload skills if your assistant asks you to. When you're ready, say **“Use AI Cloud Memory to create a memory library on this device only.”**
+The demo uses sample data and needs no GitHub sign-in. Reload skills if your assistant asks you to. When you're ready, say **“Use MemoLeaf to create a memory library on this device only.”**
 
 If your assistant only supports chat, follow the manual setup steps below.
 
@@ -79,5 +83,5 @@ python -B checks/test_cloud_ui.py
 **v0.3 ZIP · SHA-256**
 
 ```text
-2082957714fac7e573d48e4bc22a87beef2f548a1ef8ab1908e740036dbde923
+3288b7ef4c0df91c146ff92547e56486382185cab19c4632db8a1d78d1583180
 ```
